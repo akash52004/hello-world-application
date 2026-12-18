@@ -44,6 +44,7 @@ INSTALLED_APPS = [
     'rest_framework',
     'corsheaders',
     'hello',
+    
 ]
 
 MIDDLEWARE = [
@@ -134,5 +135,5 @@ MAILERS = {
     },
 }
 CORS_ALLOWED_ORIGINS = [
-    "http://localhost:5173",
+    "https://frontend-delta-weld-47.vercel.app",
 ]
