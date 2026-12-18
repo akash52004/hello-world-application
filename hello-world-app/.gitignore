@@ -1,0 +1,23 @@
+# Python
+**/venv/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Django
+**/db.sqlite3
+**/staticfiles/
+
+# React
+**/node_modules/
+**/dist/
+
+# Environment variables
+.env
+.env.*
+
+# Vercel
+.vercel/
+
+# IDE
+.vscode/
