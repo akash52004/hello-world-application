@@ -29,6 +29,7 @@ ALLOWED_HOSTS = [
     "backend-one-rho-13xoki47je.vercel.app",
     "localhost",
     "127.0.0.1",
+    '.onrender.com',
 ]
 
 
@@ -135,5 +136,6 @@ MAILERS = {
     },
 }
 CORS_ALLOWED_ORIGINS = [
+    'http://localhost:5173',
     "https://frontend-delta-weld-47.vercel.app",
 ]
