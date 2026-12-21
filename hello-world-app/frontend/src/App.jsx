@@ -3,7 +3,7 @@ import { useEffect, useState } from 'react';
 import './App.css';
 
 function App() {
-  const API_URL = 'https://backend-one-rho-13xoki47je.vercel.app';
+  const API_URL = 'https://hello-world-backend-x7sf.onrender.com';
 
   const [messages, setMessages] = useState({
     hello: 'Loading...',
