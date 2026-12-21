@@ -135,5 +135,5 @@ MAILERS = {
     },
 }
 CORS_ALLOWED_ORIGINS = [
-    "",
+    "https://frontend-delta-weld-47.vercel.app",
 ]
