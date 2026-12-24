@@ -2,9 +2,12 @@ from django.urls import path
 from . import views
 
 urlpatterns = [
-    path('hello/', views.hello_world),
-    path('greet/<str:name>/', views.greet_user),
-    path('message/', views.team_message),
+    path('hello/', views.hello_world, name='hello'),
+    path('greet/<str:name>/', views.greet_user, name='greet'),
+    path('message/', views.team_message, name='message'),
 
-    path('records/', views.get_messages),
+    path('csrf/', views.get_csrf_token, name='csrf'),
+    path('register/', views.register_user, name='register'),
+    path('login/', views.login_user, name='login'),
+    path('records/', views.get_messages, name='records'),
 ]
